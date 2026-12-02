@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Linux Admin-EAM — révision complète RHEL 10 : cours, labs, QCM et examen blanc.">
+<title>Linux Admin-EAM — Révision RHEL 10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;700;800&family=Caveat:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<aside class="sidebar" id="sidebar" aria-label="Menu principal">
+<div class="brand">
+<div class="brand-doodle" aria-hidden="true">
+<svg viewBox="0 0 64 64" width="56" height="56"><path d="M12 46c4-16 14-28 30-30 8-1 14 2 12 9-3 10-16 13-25 16-7 3-11 7-10 12 1 5 7 7 15 5 11-2 18-9 20-17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="18" r="3" fill="currentColor"/><path d="M9 53h46" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/></svg>
+</div>
+<div>
+<div class="brand-title">Linux Admin-EAM</div>
+<div class="brand-sub">RHEL 10 · Cours, labs & QCM</div>
+</div>
+</div>
+
+<nav class="nav">
+<a href="#/home" data-nav="home"><span class="nav-ico">🏠</span><span>Accueil</span></a>
+<a href="#/chapters" data-nav="chapters"><span class="nav-ico">📚</span><span>Cours</span><span class="nav-count" id="navChapters">11</span></a>
+<a href="#/labs" data-nav="labs"><span class="nav-ico">🧪</span><span>Labs</span><span class="nav-count" id="navLabs">11</span></a>
+<a href="#/qcm" data-nav="qcm"><span class="nav-ico">✅</span><span>Entraînement QCM</span></a>
+<a href="#/exam" data-nav="exam"><span class="nav-ico">⏱️</span><span>Examen blanc</span></a>
+<a href="#/example" data-nav="example"><span class="nav-ico">📝</span><span>Sujet type</span></a>
+<a href="#/memo" data-nav="memo"><span class="nav-ico">📌</span><span>Mémo commandes</span></a>
+<a href="#/tools" data-nav="tools"><span class="nav-ico">🧮</span><span>Calculateurs</span></a>
+<a href="#/progress" data-nav="progress"><span class="nav-ico">📈</span><span>Progression</span></a>
+</nav>
+
+<div class="side-progress">
+<div class="ring" id="sideRing" style="--p:0"><span id="sideRingTxt">0%</span></div>
+<div class="side-progress-txt">
+<strong>Progression globale</strong>
+<span id="sideProgressDetail">Commencer la révision</span>
+</div>
+</div>
+
+<div class="side-foot">
+<span>RHEL 10 · 11 chapitres</span>
+<span>17 PDF · 11 labs</span>
+</div>
+</aside>
+
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+
+<div class="app">
+<header class="topbar">
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+<div class="crumbs" id="crumbs"><span>Accueil</span></div>
+<div class="top-actions">
+<button class="search-trigger" id="searchBtn" aria-label="Rechercher">
+<span>🔎</span><span class="search-label">Rechercher une commande, un lab…</span><kbd>Ctrl K</kbd>
+</button>
+<button class="icon-btn" id="themeBtn" aria-label="Basculer le thème" title="Thème sombre">🌙</button>
+</div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="footer">
+<span>Linux Admin-EAM · 269 slides + 11 labs</span>
+<span class="footer-dots">● ● ●</span>
+<span>Réviser, pratiquer, recommencer 💪</span>
+</footer>
+</div>
+
+<div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Recherche" hidden>
+<div class="search-box">
+<div class="search-head">
+<span>🔎</span>
+<input id="searchInput" type="search" placeholder="Commandes, chapitres, labs, questions…" autocomplete="off">
+<button class="icon-btn" id="searchClose" aria-label="Fermer la recherche">✕</button>
+</div>
+<div class="search-results" id="searchResults"></div>
+<div class="search-hint">Échap pour fermer · Ctrl+K pour ouvrir</div>
+</div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><div class="noscript">Activez JavaScript pour utiliser l'interface.</div></noscript>
+
+<script src="data-course.js"></script>
+<script src="data-course2.js"></script>
+<script src="data-course3.js"></script>
+<script src="data-course4.js"></script>
+<script src="data-labs.js"></script>
+<script src="data-quiz.js"></script>
+<script src="data-quiz2.js"></script>
+<script src="data-quiz3.js"></script>
+<script src="data-extra.js"></script>
+<script src="data-exams.js"></script>
+<script src="app.js"></script>
+<script src="app-quiz.js"></script>
+</body>
+</html>
