@@ -559,7 +559,7 @@ select{background:var(--paper-2);border:2px solid var(--ink);border-radius:10px;
   .q-grid{grid-template-columns:repeat(10,1fr)}
 }
 @media (max-width:900px){
-  .sidebar{transform:translateX(105%);transition:transform .25s ease;box-shadow:-8px 0 24px rgba(0,0,0,.25)}
+  .sidebar{transform:translateX(-105%);transition:transform .25s ease;box-shadow:-8px 0 24px rgba(0,0,0,.25)}
   body.nav-open .sidebar{transform:translateX(0)}
   body.nav-open .overlay{opacity:1;pointer-events:auto}
   .app{margin-inline-start:0}
